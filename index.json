@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "name": "Isoxya Extension Store",
+  "description": "Community extensions for Isoxya. Each entry is checked into this repository and verified by a SHA-256 digest.",
+  "repository": "https://github.com/Isoxya/extensions",
+  "branch": "main",
+  "updated": "2026-12-09",
+  "extensions": []
+}
