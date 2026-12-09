@@ -5,5 +5,30 @@
   "repository": "https://github.com/Isoxya/extensions",
   "branch": "main",
   "updated": "2026-12-09",
-  "extensions": []
+  "extensions": [
+    {
+      "id": "action_network",
+      "name": "Action Network",
+      "version": "0.1.0",
+      "author": "Isoxya",
+      "description": "Consume the Action Network API",
+      "file": "extensions/action_network/action_network-0.1.0.isy",
+      "sha256": "b1fdae795ed74b9b4d03d3e0cc249b35d58fd2bc57d594330e59a4c211d095c5",
+      "size": 6054,
+      "homepage": "https://github.com/n8n-io/n8n",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "id": "activecampaign",
+      "name": "ActiveCampaign",
+      "version": "0.1.0",
+      "author": "Isoxya",
+      "description": "Create and edit data in ActiveCampaign",
+      "file": "extensions/activecampaign/activecampaign-0.1.0.isy",
+      "sha256": "b45f35adfe883a2a4dd154537ec0eeff7d710b3bf1bc5daa9f1cf38f3ef9e4e0",
+      "size": 1598,
+      "homepage": "https://github.com/n8n-io/n8n",
+      "license": "GPL-3.0-or-later"
+    }
+  ]
 }
